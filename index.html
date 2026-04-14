@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lumière Velas Aromáticas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+body{margin:0;font-family:Poppins;background:#fdf6f3;text-align:center;}
+
+.hero{padding:100px 20px 90px;background:#fff0f5;}
+.hero h1{font-family:'Playfair Display';font-size:60px;color:#d8a7b1;}
+.hero h2{font-size:32px;}
+.hero p{font-size:18px;color:#666;}
+
+.seccion{padding:60px 20px;}
+.titulo{font-family:'Playfair Display';font-size:30px;color:#b88793;margin-bottom:30px;}
+
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;}
+
+.card{
+background:white;
+padding:20px;
+border-radius:20px;
+width:230px;
+box-shadow:0 4px 12px rgba(0,0,0,0.05);
+cursor:pointer;
+}
+
+.card img{width:100%;border-radius:15px;}
+
+.btn{
+background:#d8a7b1;
+color:white;
+border:none;
+padding:10px;
+border-radius:10px;
+margin-top:10px;
+}
+
+.detalle{display:none;padding:90px 20px;}
+
+.volver{margin:20px;cursor:pointer;color:#d8a7b1;font-weight:bold;}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#e8b4bc;
+color:white;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- TODO EL CONTENIDO PRINCIPAL -->
+<div id="principal">
+
+<section id="inicio" class="hero">
+<h1>Lumière</h1>
+<h2>Luz de Jesús ✨</h2>
+<p>Jesús, amamos tu luz</p>
+</section>
+
+<section class="seccion">
+<div class="titulo">¿Qué es Lumière?</div>
+<p>Lumière significa luz, la luz de Jesús en cada hogar 🤍</p>
+</section>
+
+<section class="seccion">
+<div class="titulo">Nuestra esencia</div>
+<p>Velas hechas con cera natural, fragancias orgánicas y pabilo de algodón ✨</p>
+</section>
+
+<section class="seccion">
+<div class="titulo">Fragancias</div>
+<div class="grid">
+<div class="card">Coco & Naranja</div>
+<div class="card">Cedro & Limón</div>
+<div class="card">Mango & Naranja</div>
+<div class="card">Peonía Rosa</div>
+</div>
+</section>
+
+<section class="seccion" id="coleccion">
+<div class="titulo">Colección</div>
+<div class="grid">
+<div class="card" onclick="mostrar('bambu')"><img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6"><p>Bambú</p></div>
+<div class="card" onclick="mostrar('concreto')"><img src="https://images.unsplash.com/photo-1590086782792-42dd2350140d"><p>Concreto</p></div>
+<div class="card" onclick="mostrar('moldes')"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"><p>Moldes</p></div>
+<div class="card" onclick="mostrar('set')"><img src="https://images.unsplash.com/photo-1610701596061-2ecf227e85b2"><p>Set de moldes</p></div>
+<div class="card" onclick="mostrar('ramos')"><img src="https://images.unsplash.com/photo-1603575448360-153f093fd0bb"><p>Ramos</p></div>
+<div class="card" onclick="mostrar('recordatorios_preview')"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><p>Recordatorios</p></div>
+</div>
+</section>
+
+</div>
+
+<!-- DETALLES -->
+<section class="detalle" id="bambu">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Velas en bambú</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://i.imgur.com/Zl0M0nF.jpeg">
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/QjuKoTd.jpeg">
+</div>
+
+</div>
+</section>
+
+<section class="detalle" id="concreto">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Velas en concreto</h2>
+
+<div class="grid">
+<div class="card">
+<img src="https://i.imgur.com/aRvLjhn.jpeg">
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/mKfdYsU.jpeg">
+</div>
+</div>
+
+</section>
+
+<section class="detalle" id="Velas en moldes">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Moldes por unidad</h2>
+<div class="grid">
+<div class="card">Molde 1</div>
+<div class="card">Molde 2</div>
+<div class="card">Molde 3</div>
+<div class="card">Molde 4</div>
+<div class="card">Molde 5</div>
+</div>
+</section>
+
+<section class="detalle" id="set">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Set de moldes</h2>
+<div class="grid">
+<div class="card">Set 1</div>
+<div class="card">Set 2</div>
+<div class="card">Set 3</div>
+<div class="card">Set 4</div>
+<div class="card">Set 5</div>
+<div class="card">Set 6</div>
+<div class="card">Set 7</div>
+<div class="card">Set 8</div>
+</div>
+</section>
+
+<section class="detalle" id="ramos">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Ramos</h2>
+<div class="card">Ramo especial</div>
+</section>
+
+<section class="detalle" id="recordatorios_preview">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Recordatorios</h2>
+<div class="grid">
+<div class="card" onclick="mostrar('recordatorios')">
+<img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4">
+<p>Ver todos</p>
+</div>
+</div>
+</section>
+
+<section class="detalle" id="recordatorios">
+<div class="volver" onclick="mostrar('recordatorios_preview')">← Volver</div>
+<h2>Recordatorios</h2>
+<div class="grid">
+<div class="card">1</div><div class="card">2</div><div class="card">3</div><div class="card">4</div>
+<div class="card">5</div><div class="card">6</div><div class="card">7</div><div class="card">8</div>
+<div class="card">9</div><div class="card">10</div><div class="card">11</div><div class="card">12</div>
+<div class="card">13</div><div class="card">14</div>
+</div>
+</section>
+
+<a id="whatsapp" href="https://wa.me/573167927990?text=Hola quiero información sobre Lumière ✨" class="whatsapp">💬</a>
+
+<footer id="footer" style="margin-top:40px;padding:20px;color:#777;">
+© 2026 Lumière - Hecho con amor, fe y propósito 🤍
+</footer>
+
+<script>
+function mostrar(id){
+document.getElementById("principal").style.display="none";
+document.getElementById("whatsapp").style.display="none";
+document.getElementById("footer").style.display="none";
+
+document.querySelectorAll(".detalle").forEach(s=>s.style.display="none");
+document.getElementById(id).style.display="block";
+
+window.scrollTo(0,0);
+}
+
+function volver(){
+document.getElementById("principal").style.display="block";
+document.getElementById("whatsapp").style.display="block";
+document.getElementById("footer").style.display="block";
+
+document.querySelectorAll(".detalle").forEach(s=>s.style.display="none");
+
+document.getElementById("coleccion").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
